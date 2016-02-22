@@ -8,3 +8,4 @@ Feature, fix, and improvement are as follows
 - [ ] Add all test-case to cover all API calling [[#5](https://github.com/playbasis/mobile-sdk-ios/issues/5)]
 - [ ] Review, fix, and improve the flow of setting api key, and api secret [[#6](https://github.com/playbasis/mobile-sdk-ios/issues/6)]
 - [ ] Change name of repository [[#7](https://github.com/playbasis/mobile-sdk-ios/issues/7)]
+- [ ] Fix and improve properties exposed from data structure as sent out as response from API call.
