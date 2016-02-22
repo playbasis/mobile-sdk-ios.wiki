@@ -9,3 +9,4 @@ Feature, fix, and improvement are as follows
 - [ ] Review, fix, and improve the flow of setting api key, and api secret [[#6](https://github.com/playbasis/mobile-sdk-ios/issues/6)]
 - [ ] Change name of repository [[#7](https://github.com/playbasis/mobile-sdk-ios/issues/7)]
 - [ ] Fix and improve properties exposed from data structure as sent out as response from API call.
+- [ ] Make demo app (bundled with iOS SDK) auto-layout.
